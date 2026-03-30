@@ -1,0 +1,35 @@
+{
+  "name": "ajs-health",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest --coverage",
+    "lint": "eslint src __tests__",
+    "lint:fix": "eslint src __tests__ --fix"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/akumakake/ajs-health.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/akumakake/ajs-health/issues"
+  },
+  "homepage": "https://github.com/akumakake/ajs-health#readme",
+  "devDependencies": {
+    "@babel/cli": "^7.28.6",
+    "@babel/core": "^7.29.0",
+    "@babel/eslint-parser": "^7.28.6",
+    "@babel/preset-env": "^7.29.2",
+    "eslint": "^10.1.0",
+    "eslint-plugin-jest": "^29.15.1",
+    "jest": "^30.3.0"
+  },
+  "dependencies": {
+    "core-js": "^3.49.0"
+  }
+}
